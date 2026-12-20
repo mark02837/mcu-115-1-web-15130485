@@ -52,6 +52,20 @@ header .book-brand nav {
   display: var(--nav-display);
   gap: 1.5rem;
 }
+header .book-brand .active {
+  position: relative;
+  color: var(--primary-color);
+}
+header .book-brand .active::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  position: absolute;
+  left: calc(50% - 2.5px);
+  bottom: -8px;
+}
 
 section {
   width: 100%;

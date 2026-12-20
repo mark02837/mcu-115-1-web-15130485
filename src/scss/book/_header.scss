@@ -16,8 +16,23 @@ header {
     @include common.fontStyle(1.25rem, 700, 1.75rem);
     color: var(--primary-color);
     nav {
-    display: var(--nav-display);
-    gap: 1.5rem;
+      display: var(--nav-display);
+      gap: 1.5rem;
+    }
+    .active {
+      position: relative;
+      color: var(--primary-color);
+
+      &::after {
+        content: "";
+        width: 5px;
+        height: 5px;
+        background-color: var(--primary-color);
+        border-radius: 50%;
+        position: absolute;
+        left: calc(50% - 2.5px);
+        bottom: -8px;
+      }
     }
   }
 }
