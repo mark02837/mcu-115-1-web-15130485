@@ -105,6 +105,17 @@ section main.wrapper > div.page {
   outline: solid 1px red;
   min-height: 700px;
 }
+section main.wrapper > div.page div.title {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+section main.wrapper > div.page div.title h2 {
+  margin: 0;
+  margin-bottom: 0.5rem;
+}
+section main.wrapper > div.page div.title strong {
+  color: var(--gray-color-500);
+}
 section a {
   color: var(--text-color);
   text-decoration: inherit;
