@@ -23,7 +23,7 @@ section {
     padding-right: var(--container-padding-right);
 
     > div {
-      outline: solid 1px red;
+      padding-block: 4rem;
 
       &[id] {
         scroll-margin-top: var(--book-header-offset);
@@ -34,16 +34,17 @@ section {
       }
 
       &.page {
+        outline: solid 1px red;
         min-height: 700px;
       }
     }
   }
   a {
-  color: var(--text-color);
-  text-decoration: inherit;
+    color: var(--text-color);
+    text-decoration: inherit;
 
-  &:hover {
-    color: var(--primary-color);
+    &:hover {
+      color: var(--primary-color);
+    }
   }
 }
- }
